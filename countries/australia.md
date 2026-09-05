@@ -1,24 +1,36 @@
-# Australia
+# Australia (AU)
 
-## Overview
+Charity page: https://giveradar.com/country/australia/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | AU |
-| Organizations | ~64,000 |
-| Update Frequency | Regular |
-| Primary Language | English |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Australian Charities and Not-for-profits Commission (ACNC) (https://www.acnc.gov.au/charity) |
+| Format | Bulk CSV download (Charity Register + AIS) |
+| Last refresh | 2026-04 |
+| Organizations imported | ~64,600 |
+| Listed on GiveRadar | 63,891 |
 
-### ACNC Register (Australian Charities and Not-for-profits Commission)
-- **Type**: Government registry
-- **Records**: ~64,000 registered charities
-- **Fields**: Name, ABN, address, activities, size, subtypes, financial data
-- **URL**: [acnc.gov.au](https://www.acnc.gov.au/)
-- **Format**: CKAN API + bulk CSV download
-- **Update**: Regular
+Full charity register plus Annual Information Statements with financials.
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, GlobalGiving, Open Sanctions
-- Deep website scraping (English patterns)
+## Identifier
+
+| | |
+|---|---|
+| Name | ABN (Australian Business Number) |
+| Format | 11 digits |
+| Authority | Australian Charities and Not-for-profits Commission (ACNC) |
+| Example | 11005357522 |
+
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 66% |
+| Email | 38% |
+| Financial figures | 70% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

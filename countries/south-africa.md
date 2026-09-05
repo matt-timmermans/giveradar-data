@@ -1,21 +1,34 @@
-# South Africa
+# South Africa (ZA)
 
-## Overview
+Charity page: https://giveradar.com/country/south-africa/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | ZA |
-| Organizations | ~136,000 |
-| Update Frequency | Varies |
-| Primary Language | English |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Department of Social Development NPO Directorate (http://www.npo.gov.za/) |
+| Format | REST API |
+| Last refresh | 2026-04 |
+| Organizations imported | ~265,000 |
+| Listed on GiveRadar | 209,998 |
 
-### DSD NPO Registry (Department of Social Development)
-- **Type**: Government registry
-- **Records**: ~136,000 nonprofit organizations
-- **Fields**: Name, NPO number, legal form, address, directors, status
-- **Format**: Government portal
+## Identifier
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
+| | |
+|---|---|
+| Name | NPO Number |
+| Format | DDD-DDD |
+| Authority | Department of Social Development |
+| Example | 002-001-NPO |
+
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 5% |
+| Email | 67% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

@@ -1,29 +1,34 @@
-# Canada
+# Canada (CA)
 
-## Overview
+Charity page: https://giveradar.com/country/canada/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | CA |
-| Organizations | ~80,000 |
-| Update Frequency | Annual (T3010 filings) |
-| Primary Language | English / French |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Canada Revenue Agency (CRA) T3010 Charity Returns (https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyBscSrch) |
+| Format | Bulk CSV download |
+| Last refresh | 2026-04 |
+| Organizations imported | ~80,300 |
+| Listed on GiveRadar | 61,497 |
 
-### CRA T3010 (Canada Revenue Agency)
-- **Type**: Government registry and financial filings
-- **Records**: ~80,000 registered charities
-- **Fields**: Name, BN, address, programs, revenue, expenditure, assets, compensation
-- **URL**: [open.canada.ca](https://open.canada.ca/)
-- **Format**: OData API + bulk download
-- **Update**: Annual filing cycle
+## Identifier
 
-### CRA Directors
-- **Type**: Government officer records
-- **Fields**: Director names, positions
-- **Format**: OData API
+| | |
+|---|---|
+| Name | Business Number / BN-RR |
+| Format | 9 digits + RR + 4 digits |
+| Authority | Canada Revenue Agency (CRA) |
+| Example | 118810901RR0001 |
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, GlobalGiving, Open Sanctions
-- Deep website scraping (English/French patterns)
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 43% |
+| Email | 35% |
+| Financial figures | 93% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

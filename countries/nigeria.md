@@ -1,21 +1,34 @@
-# Nigeria
+# Nigeria (NG)
 
-## Overview
+Charity page: https://giveradar.com/country/nigeria/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | NG |
-| Organizations | ~78,000 |
-| Update Frequency | Varies |
-| Primary Language | English |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Corporate Affairs Commission (CAC) (https://www.cac.gov.ng/) |
+| Format | Public register |
+| Last refresh | 2026-02 |
+| Organizations imported | ~19,500 |
+| Listed on GiveRadar | 15,448 |
 
-### CAC ICRP API (Corporate Affairs Commission)
-- **Type**: Government registry
-- **Records**: ~78,000 nonprofit organizations
-- **Fields**: Name, registration number, type, address, directors, status
-- **Format**: REST API
+## Identifier
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
+| | |
+|---|---|
+| Name | RC Number |
+| Format | RC + variable digits |
+| Authority | Corporate Affairs Commission |
+| Example | RC-12345 |
+
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 1% |
+| Email | 1% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

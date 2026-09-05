@@ -1,28 +1,34 @@
-# Switzerland
+# Switzerland (CH)
 
-## Overview
+Charity page: https://giveradar.com/country/switzerland/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | CH |
-| Organizations | ~96,000 |
-| Update Frequency | Varies by source |
-| Primary Language | German / French / Italian |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Zentralregister der schweizerischen Stiftungen (ZEWO + foundation registry) (https://www.edi.admin.ch/edi/en/home/topics/foundation-supervision.html) |
+| Format | Public register |
+| Last refresh | 2026-02 |
+| Organizations imported | ~30,200 |
+| Listed on GiveRadar | 26,049 |
 
-### ESA (Eidgenossische Steuerverwaltung)
-- **Type**: Government tax-exempt registry
-- **Records**: ~19,000 tax-exempt organizations
-- **Fields**: Name, UID, canton, tax-exempt status
-- **Format**: Government portal
+## Identifier
 
-### ZEFIX via LINDAS SPARQL
-- **Type**: Government commercial registry
-- **Records**: ~77,000 associations and foundations
-- **Fields**: Name, UID, legal form, address, canton, registration date
-- **URL**: [zefix.ch](https://www.zefix.ch/)
-- **Format**: SPARQL endpoint (LINDAS)
+| | |
+|---|---|
+| Name | UID (Unternehmens-Identifikationsnummer) |
+| Format | CHE-XXX.XXX.XXX |
+| Authority | Federal Statistical Office |
+| Example | CHE-105.929.353 |
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 1% |
+| Email | 1% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

@@ -1,23 +1,34 @@
-# Finland
+# Finland (FI)
 
-## Overview
+Charity page: https://giveradar.com/country/finland/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | FI |
-| Organizations | ~104,000 |
-| Update Frequency | Regular |
-| Primary Language | Finnish |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | PRH (Finnish Patent and Registration Office), Poliisihallitus fundraising permits, Vero tax lists, STEA (https://avoindata.prh.fi/en) |
+| Format | Open data API + published registers |
+| Last refresh | 2026-08 |
+| Organizations imported | ~107,000 |
+| Listed on GiveRadar | 81,951 |
 
-### PRH (Patent and Registration Office)
-- **Type**: Government registry
-- **Records**: ~5,300 registered associations/foundations
-- **Fields**: Name, registration number, legal form, address, rules, board members
-- **URL**: [prh.fi](https://www.prh.fi/)
-- **Format**: Government portal
+## Identifier
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
-- Deep website scraping (Finnish-language patterns)
+| | |
+|---|---|
+| Name | Y-tunnus (Business ID) or association register number |
+| Format | 7 digits + checksum, or a dotted register number |
+| Authority | PRH |
+| Example | 0202156-6 |
+
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 5% |
+| Email | 3% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

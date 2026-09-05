@@ -1,29 +1,34 @@
-# India
+# India (IN)
 
-## Overview
+Charity page: https://giveradar.com/country/india/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | IN |
-| Organizations | ~3,200,000 |
-| Update Frequency | Varies |
-| Primary Language | English / Hindi |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | FCRA register (Ministry of Home Affairs, FCRA Online) (https://fcraonline.nic.in/) |
+| Format | Bulk CSV download |
+| Last refresh | 2026-02 |
+| Organizations imported | ~14,600 |
+| Listed on GiveRadar | 14,544 |
 
-### NGO Darpan Portal
-- **Type**: Government NGO registry (NITI Aayog)
-- **Records**: 3,200,000+ NGOs
-- **Fields**: Name, registration number, address, sectors, key persons, funding sources
-- **URL**: [ngodarpan.gov.in](https://ngodarpan.gov.in/)
-- **Format**: Web portal / scraping
-- **Update**: Continuous registration
+## Identifier
 
-## Data Quality Notes
-- Largest nonprofit dataset by number of organizations
-- Many small, local organizations with limited data
-- State-level registration adds complexity to deduplication
+| | |
+|---|---|
+| Name | NGO Darpan Unique ID |
+| Format | Variable alphanumeric |
+| Authority | NITI Aayog |
+| Example | AP/2017/0151200 |
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, GlobalGiving, Open Sanctions
-- Deep website scraping (English/Hindi patterns)
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 1% |
+| Email | 0% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

@@ -1,22 +1,34 @@
-# Peru
+# Peru (PE)
 
-## Overview
+Charity page: https://giveradar.com/country/peru/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | PE |
-| Organizations | ~17,000 |
-| Update Frequency | Varies |
-| Primary Language | Spanish |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Agencia Peruana de Cooperación Internacional (APCI) (https://www.apci.gob.pe/) |
+| Format | Public register |
+| Last refresh | 2026-02 |
+| Organizations imported | ~3,500 |
+| Listed on GiveRadar | 3,112 |
 
-### APCI (Peruvian Agency for International Cooperation)
-- **Type**: Government registry
-- **Records**: ~17,000 registered NGOs
-- **Fields**: Name, RUC, legal form, address, sectors, status
-- **URL**: [apci.gob.pe](https://www.apci.gob.pe/)
-- **Format**: Government portal
+## Identifier
 
-## Enrichment Sources
-- Wikidata/Wikipedia, Open Sanctions
+| | |
+|---|---|
+| Name | RUC |
+| Format | 11 digits |
+| Authority | APCI / SUNAT |
+| Example | 20100123456 |
+
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 1% |
+| Email | 0% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

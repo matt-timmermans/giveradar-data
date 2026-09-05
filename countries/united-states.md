@@ -1,66 +1,36 @@
-# United States
+# United States (US)
 
-## Overview
+Charity page: https://giveradar.com/country/united-states/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | US |
-| Organizations | ~1,530,000 |
-| Update Frequency | Monthly |
-| Primary Language | English |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | IRS Exempt Organizations Master File + Form 990 filings (https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf) |
+| Format | Bulk CSV + XML download |
+| Last refresh | 2026-04 |
+| Organizations imported | ~1,581,000 |
+| Listed on GiveRadar | 1,276,664 |
 
-### IRS Business Master File (BMF)
-- **Type**: Government registry
-- **Records**: ~1.9M tax-exempt organizations
-- **Fields**: Name, EIN, address, NTEE code, ruling date, asset amount, revenue, foundation type
-- **URL**: [irs.gov/charities-non-profits](https://www.irs.gov/charities-non-profits)
-- **Format**: CSV bulk download
-- **Update**: Monthly
+501(c)(3) public charities and private foundations; fiscal-year financials from electronically filed 990s.
 
-### ProPublica Nonprofit Explorer
-- **Type**: Aggregated IRS data + 990 filings
-- **Records**: All US 501(c)(3) organizations
-- **Fields**: Financial filings (multi-year), officers, compensation, program descriptions
-- **URL**: [projects.propublica.org/nonprofits](https://projects.propublica.org/nonprofits/)
-- **Format**: REST API (free, no key required)
-- **Update**: As filings become available
+## Identifier
 
-### Charity Navigator
-- **Type**: Independent rating agency
-- **Records**: ~200,000 rated organizations
-- **Fields**: Overall score, financial score, accountability score, star rating
-- **URL**: [charitynavigator.org](https://www.charitynavigator.org/)
-- **Format**: GraphQL API (API key required)
-- **Update**: Continuous
+| | |
+|---|---|
+| Name | EIN (Employer Identification Number) |
+| Format | 9 digits, hyphenated XX-XXXXXXX |
+| Authority | Internal Revenue Service (IRS) |
+| Example | 13-1635294 |
 
-### GuideStar / Candid
-- **Type**: Transparency platform
-- **Records**: ~2.5M organizations (various seal levels)
-- **Fields**: Transparency seal (Bronze/Silver/Gold/Platinum), program data
-- **URL**: [guidestar.org](https://www.guidestar.org/)
-- **Format**: REST API (API key required)
-- **Update**: Continuous
+## Coverage on GiveRadar
 
-### Every.org
-- **Type**: Donation platform with data
-- **Records**: ~1.5M organizations
-- **Fields**: Description, tags, donation URL, logo
-- **URL**: [every.org](https://www.every.org/)
-- **Format**: Partner API
-- **Update**: Continuous
+| Field | Share of listed organizations |
+|---|---|
+| Website | 26% |
+| Email | 14% |
+| Financial figures | 45% |
 
-## Enrichment Sources
-- Wikidata/Wikipedia (logos, social media, descriptions)
-- GlobalGiving (vetted project data)
-- IATI (international aid activities)
-- Open Sanctions (sanctions screening)
-- Trustpilot (public reviews)
-- Deep website scraping (contact info, social media, donation pages)
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
 
-## Data Quality Notes
-- EIN is the unique identifier for US nonprofits
-- Financial data available for ~65% of organizations (those filing 990/990-EZ)
-- NTEE codes provide standardized classification
-- Charity Navigator covers the largest and most well-known organizations
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

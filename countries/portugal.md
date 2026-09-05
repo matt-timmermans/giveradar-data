@@ -1,21 +1,36 @@
-# Portugal
+# Portugal (PT)
 
-## Overview
+Charity page: https://giveradar.com/country/portugal/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | PT |
-| Organizations | ~37,000 |
-| Update Frequency | Varies |
-| Primary Language | Portuguese |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Directory | Base de Dados Social (BDS) (http://www.seg-social.pt/) |
+| Format | REST API |
+| Last refresh | 2026-04 |
+| Organizations imported | ~36,600 |
+| Listed on GiveRadar | 36,576 |
 
-### Base de Dados Social
-- **Type**: Government social database
-- **Records**: ~37,000 social organizations
-- **Fields**: Name, NIF, legal form, address, activities, district
-- **Format**: Government portal
+This country has no importable government charity register. Organizations here are listed on GiveRadar from a directory source; they are not registry-verified. Pages say "listed on GiveRadar", not "registered".
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
+## Identifier
+
+| | |
+|---|---|
+| Name | NIPC (Pessoa Coletiva) |
+| Format | 9 digits |
+| Authority | Base de Dados Social |
+| Example | 500051070 |
+
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 25% |
+| Email | 39% |
+| Financial figures | 1% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

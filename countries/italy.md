@@ -1,29 +1,34 @@
-# Italy
+# Italy (IT)
 
-## Overview
+Charity page: https://giveradar.com/country/italy/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | IT |
-| Organizations | ~140,000 |
-| Update Frequency | Varies by source |
-| Primary Language | Italian |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | RUNTS (Registro Unico Nazionale del Terzo Settore) (https://servizi.lavoro.gov.it/runts/) |
+| Format | Public register |
+| Last refresh | 2026-02 |
+| Organizations imported | ~140,500 |
+| Listed on GiveRadar | 149,139 |
 
-### RUNTS (Registro Unico Nazionale del Terzo Settore)
-- **Type**: Government registry
-- **Records**: ~350,000 third-sector organizations
-- **Fields**: Name, fiscal code, legal form, address, activities, registration date
-- **URL**: [servizi.lavoro.gov.it](https://servizi.lavoro.gov.it/)
-- **Format**: Government portal
+## Identifier
 
-### Agenzia delle Entrate - 5 per Mille
-- **Type**: Government tax benefit list
-- **Records**: ~38,000 organizations receiving 5 per mille tax allocations
-- **Fields**: Name, fiscal code, amount received, category
-- **Format**: Published lists (PDF/CSV)
+| | |
+|---|---|
+| Name | Codice Fiscale (RUNTS) |
+| Format | 16 alphanumeric |
+| Authority | RUNTS / Agenzia delle Entrate |
+| Example | 97058180821 |
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
-- Deep website scraping (Italian-language patterns)
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 0% |
+| Email | 98% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

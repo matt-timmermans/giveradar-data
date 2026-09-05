@@ -1,29 +1,34 @@
-# Japan
+# Japan (JP)
 
-## Overview
+Charity page: https://giveradar.com/country/japan/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | JP |
-| Organizations | ~89,000 |
-| Update Frequency | Regular |
-| Primary Language | Japanese |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Cabinet Office NPO Portal Site (https://www.npo-homepage.go.jp/) |
+| Format | Bulk download |
+| Last refresh | 2026-03 |
+| Organizations imported | ~89,100 |
+| Listed on GiveRadar | 49,473 |
 
-### Cabinet Office NPO Portal
-- **Type**: Government NPO registry
-- **Records**: ~89,000 NPO corporations
-- **Fields**: Name, address, purpose, activities, officers, financial data, prefecture
-- **URL**: [npo-homepage.go.jp](https://www.npo-homepage.go.jp/)
-- **Format**: Bulk ZIP download (cp932 encoding, 68 prefectures)
-- **Update**: Regular
+## Identifier
 
-## Data Quality Notes
-- Data uses cp932 (Shift_JIS) encoding, requires conversion
-- Organized by 68 prefectures (47 prefectures + designated cities)
-- Japanese-language fields require careful handling for search/display
+| | |
+|---|---|
+| Name | Hojin Bango (Corporate Number) |
+| Format | 13 digits |
+| Authority | National Tax Agency |
+| Example | 8000012010023 |
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
-- Deep website scraping (Japanese-language patterns)
+## Coverage on GiveRadar
+
+| Field | Share of listed organizations |
+|---|---|
+| Website | 5% |
+| Email | 5% |
+| Financial figures | 3% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

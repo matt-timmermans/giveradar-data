@@ -1,33 +1,34 @@
-# Spain
+# Spain (ES)
 
-## Overview
+Charity page: https://giveradar.com/country/spain/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | ES |
-| Organizations | ~234,000 |
-| Update Frequency | Varies by source |
-| Primary Language | Spanish |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Registro Nacional de Asociaciones (Ministerio del Interior) (https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/asociaciones/) |
+| Format | Bulk download |
+| Last refresh | 2026-02 |
+| Organizations imported | ~190,000 |
+| Listed on GiveRadar | 184,546 |
 
-### Ministry of Justice Foundations Register
-- **Type**: Government registry
-- **Records**: ~14,000 foundations
-- **Fields**: Name, registration number, purpose, address
-- **Format**: Government portal
+## Identifier
 
-### Regional Association Registers
-- **Type**: Autonomous community registries
-- **Records**: ~575,000 associations across regions
-- **Fields**: Name, address, purpose, registration date, legal form
-- **Format**: Varies by region (web portals, bulk downloads)
+| | |
+|---|---|
+| Name | Numero de inscripción RNA |
+| Format | Variable per registry |
+| Authority | Registro Nacional de Asociaciones |
+| Example | NA |
 
-## Data Quality Notes
-- Highly decentralized: each autonomous community maintains its own register
-- Foundation data is centralized at the national level
-- Association data requires aggregation from 17 regional sources
+## Coverage on GiveRadar
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
-- Deep website scraping (Spanish-language patterns)
+| Field | Share of listed organizations |
+|---|---|
+| Website | 4% |
+| Email | 6% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

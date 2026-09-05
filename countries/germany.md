@@ -1,49 +1,36 @@
-# Germany
+# Germany (DE)
 
-## Overview
+Charity page: https://giveradar.com/country/germany/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | DE |
-| Organizations | ~905,000 |
-| Update Frequency | Varies by source |
-| Primary Language | German |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Bundeszentralamt für Steuern (BZSt) Zuwendungsempfängerregister (https://www.bzst.de/DE/Unternehmen/Zuwendungsempfaengerregister_organisation/zuwendungsempfaengerregister_organisation_node.html) |
+| Format | Public charity register |
+| Last refresh | 2026-05 |
+| Organizations imported | ~682,300 |
+| Listed on GiveRadar | 682,326 |
 
-### ZER/BZSt Register
-- **Type**: Government tax-exempt registry
-- **Records**: ~24,000 tax-exempt organizations
-- **Fields**: Name, registration details, tax-exempt status
-- **Format**: Government portal
+Tax-deductible donation recipients (682K listed after 228K non-charity exclusions); supplemented with OffeneRegister, betterplace, Bundestag Lobbyregister.
 
-### OffeneRegister
-- **Type**: Open data company register
-- **Records**: ~330,000 organizations
-- **Fields**: Name, legal form, address, registration data
-- **URL**: [offeneregister.de](https://offeneregister.de/)
-- **Format**: Bulk download / API
+## Identifier
 
-### betterplace.org
-- **Type**: Donation platform
-- **Records**: ~12,000 organizations
-- **Fields**: Name, description, projects, donation data
-- **URL**: [betterplace.org](https://www.betterplace.org/)
-- **Format**: REST API
+| | |
+|---|---|
+| Name | Steuernummer (in lieu of registry ID) |
+| Format | Varies by Bundesland |
+| Authority | Bundeszentralamt für Steuern (BZSt) |
+| Example | 27/680/53110 |
 
-### Bundestag Lobbyregister
-- **Type**: Government lobby registry
-- **Records**: ~1,600 organizations
-- **Fields**: Name, representatives, interests, financial disclosures
-- **Format**: Public register
+## Coverage on GiveRadar
 
-### Quality Seals and Memberships
-- **DZI Seal**: German Institute for Social Issues quality seal for charities
-- **Spendenrat**: German Donations Council member organizations
-- **VENRO**: Association of German Development and Humanitarian Aid NGOs
-- **Caritas Facilities**: Catholic welfare organization facility register
-- **Diakonie Facilities**: Protestant welfare organization facility register
+| Field | Share of listed organizations |
+|---|---|
+| Website | 3% |
+| Email | 3% |
+| Financial figures | 1% |
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
-- Deep website scraping (German-language patterns)
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

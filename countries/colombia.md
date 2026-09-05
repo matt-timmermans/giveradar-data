@@ -1,35 +1,34 @@
-# Colombia
+# Colombia (CO)
 
-## Overview
+Charity page: https://giveradar.com/country/colombia/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | CO |
-| Organizations | ~279,000 |
-| Update Frequency | Varies by source |
-| Primary Language | Spanish |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | RUES (Registro Unico Empresarial y Social) + DIAN RTE (https://www.datos.gov.co/) |
+| Format | API (Socrata) |
+| Last refresh | 2026-02 |
+| Organizations imported | ~272,200 |
+| Listed on GiveRadar | 161,133 |
 
-### RUES National Registry (datos.gov.co)
-- **Type**: Government business registry
-- **Records**: ~317,000 ESALs (Entidades Sin Animo de Lucro)
-- **Fields**: Name, NIT, legal form, address, registration date
-- **URL**: [datos.gov.co](https://www.datos.gov.co/) (dataset c82u-588k)
-- **Format**: Socrata API / CSV download
+## Identifier
 
-### DIAN RTE Tax-Exempt List
-- **Type**: Government tax authority
-- **Records**: ~45,000 tax-exempt organizations
-- **Fields**: Name, NIT, tax regime, exempt status
-- **Format**: Published list
+| | |
+|---|---|
+| Name | NIT |
+| Format | 9-10 digits |
+| Authority | DIAN |
+| Example | 830101234 |
 
-### Regional Datasets
-- **Type**: Local government registries
-- **Records**: Regional ESALs (Armenia, Casanare, others)
-- **Fields**: Name, address, contact info, representatives
-- **Format**: Open data portals
+## Coverage on GiveRadar
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, Open Sanctions
-- Deep website scraping (Spanish-language patterns)
+| Field | Share of listed organizations |
+|---|---|
+| Website | 0% |
+| Email | 1% |
+| Financial figures | 0% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/

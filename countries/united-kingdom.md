@@ -1,42 +1,36 @@
-# United Kingdom
+# United Kingdom (GB)
 
-## Overview
+Charity page: https://giveradar.com/country/united-kingdom/
 
-| Metric | Value |
-|--------|-------|
-| Country Code | GB |
-| Organizations | ~171,000 |
-| Update Frequency | Monthly |
-| Primary Language | English |
+## Source
 
-## Data Sources
+| | |
+|---|---|
+| Register | Charity Commission for England & Wales (CCEW), OSCR (Scotland), CCNI (Northern Ireland) (https://register-of-charities.charitycommission.gov.uk/) |
+| Format | Bulk JSON + CSV downloads |
+| Last refresh | 2026-06 |
+| Organizations imported | ~203,617 |
+| Listed on GiveRadar | 203,809 |
 
-### Charity Commission for England and Wales (CCEW)
-- **Type**: Government registry
-- **Records**: ~170,000 registered charities
-- **Fields**: Name, registration number, activities, income, expenditure, trustees, contact info, classification
-- **URL**: [gov.uk/government/organisations/charity-commission](https://www.gov.uk/government/organisations/charity-commission)
-- **Format**: Bulk CSV download + API
-- **Update**: Monthly
+England & Wales from CCEW (incl. annual returns + trustee records); Scotland from the OSCR 5-year register export; Northern Ireland from the CCNI register. Welsh charities are postcode-tagged so all four nations can be filtered separately.
 
-### CCEW Financial Data
-- **Type**: Government financial records
-- **Fields**: Annual return data, income, spending, reserves, employee count
-- **Format**: Bulk CSV
+## Identifier
 
-### CCEW Trustees
-- **Type**: Government officer records
-- **Fields**: Trustee names, appointment dates
-- **Format**: Bulk CSV
+| | |
+|---|---|
+| Name | Charity Number |
+| Format | 6-7 digits, optional sub-number |
+| Authority | Charity Commission for England and Wales / OSCR / CCNI |
+| Example | 1101377 |
 
-### FindThatCharity (CharityBase)
-- **Type**: Aggregator (CCEW + OSCR + CCNI)
-- **Records**: UK-wide coverage including Scotland and Northern Ireland
-- **Fields**: Aggregated charity data from all three UK regulators
-- **URL**: [findthatcharity.uk](https://findthatcharity.uk/)
-- **Format**: REST API (free)
-- **Update**: Regular
+## Coverage on GiveRadar
 
-## Enrichment Sources
-- Wikidata/Wikipedia, IATI, GlobalGiving, Open Sanctions, Trustpilot
-- Deep website scraping (English patterns)
+| Field | Share of listed organizations |
+|---|---|
+| Website | 58% |
+| Email | 81% |
+| Financial figures | 88% |
+
+Coverage reflects what the register publishes plus what GiveRadar could verify from each organization's own website. Fields are left empty where the source publishes nothing.
+
+Generated 2026-09-05 from GiveRadar's data-lineage tables. Full list: https://giveradar.com/data-sources/
